@@ -1,0 +1,115 @@
+body {
+  background-color: rgb(0, 73, 98);
+  color: blue; 
+  font: 16px/1,4 system-uni;
+}
+
+/* 1) */
+
+
+.scene {
+position: relative;
+width: 700px;
+height: 400px;
+margin: 21px auto;
+}
+
+/* 2) */
+
+.titre { 
+position:absolute; 
+margin-top: 14px;
+left: 22px;
+letter-spacing: 2px;
+margin:0;
+}
+
+/* 3) */
+.situation {
+  position: absolute;
+  left: 30px;
+  right: 30px;
+  bottom: 21px;
+  padding: 12px 16px;
+  text-align: center;
+  background: rgba(14, 50, 208, 0.45);          
+}
+
+/* 4) */
+.lien {
+  position: absolute;
+  left: 355px;
+  top: 300px;
+  width: 100px;
+  height: 250px;
+  cursor: pointer;
+  outline: none;
+}
+
+.lien {
+  background: rgba(244, 2, 2, 0.945);    
+
+#menu { font-size: 20px;} 
+
+
+}
+
+
+body {
+    background-color: #0b1d26;
+    color: #f0e6d6;
+    font-family: 'Georgia', serif;
+    text-align: center;
+    padding: 40px;
+    background-image: url('https://images.unsplash.com/photo-1588459461926-bcdb9a5b6c52'); /* Image de fond pirate */
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+/* Titre */
+h1 {
+    font-size: 2.5em;
+    margin-bottom: 20px;
+    text-shadow: 2px 2px 4px #000;
+}
+
+/* Paragraphe */
+p {
+    font-size: 1.2em;
+    margin-bottom: 40px;
+    text-shadow: 1px 1px 3px #000;
+}
+
+/* Zone de navigation */
+.choix-navigation {
+    margin-top: 50px;
+}
+
+/* Liens de navigation */
+.choix-navigation a {
+    display: inline-block;
+    background-color: #8b4513;
+    color: #fff8dc;
+    text-decoration: none;
+    padding: 15px 30px;
+    margin: 10px;
+    border-radius: 10px;
+    font-weight: bold;
+    transition: background-color 0.3s, transform 0.2s;
+    box-shadow: 3px 3px 6px #000;
+}
+
+.choix-navigation a:hover {
+    background-color: #a0522d;
+    transform: scale(1.05);
+}
+
+    .mon-bouton {
+  text-align: center;
+}
+
+.mon-bouton:hover {
+      background-color: #002b48;
+    }
+
